@@ -49,9 +49,10 @@ state both faces.) This module pins that boundary HONESTLY.
     `LiAgreesWith` (`computed = classical Li`). Each is shown genuine/inhabited; the real instances
     need ζ and — crucially — do NOT bear on positivity. REALIZATION LEDGER: `LiDecomposition`
     realized non-trivially at `n = 1` (v0.15.3), `n = 1, 2` (v0.18.0,
-    `Analysis.li_decomposition_two_realized`), and `n = 1, 2, 3` (v0.22.0,
-    `Analysis.li_decomposition_three_realized`, once `γ₂` gives `λ₃`); `ExplicitFormulaTrace` and
-    `LiAgreesWith` realized at the built slices (v0.19.0, `Analysis/LiComplete.lean`) — the
+    `Analysis.li_decomposition_two_realized`), `n = 1, 2, 3` (v0.22.0,
+    `Analysis.li_decomposition_three_realized`, once `γ₂` gives `λ₃`), and `n = 1, …, 5` (v0.22.0,
+    `Analysis.li_decomposition_five_realized`, once `γ₃, γ₄` give `λ₄, λ₅`); `ExplicitFormulaTrace`
+    and `LiAgreesWith` realized at the built slices (v0.19.0, `Analysis/LiComplete.lean`) — the
     interfaces are retired exactly as far as the built `λ` slices reach, and no further.
 
   • The Li coefficients are typed as `λ : Nat → ExactBoundedReal` (a stream of certified-enclosure

@@ -97,6 +97,13 @@ open UOR.Bridge.F1Square
 #print axioms Analysis.li_decomposition_three_realized
 #print axioms Analysis.liThree_evidence
 
+-- v0.22.0 — the Bombieri–Lagarias decomposition of λ₄, λ₅ and the five-slice
+-- realization of Li.LiDecomposition (Analysis/LiFive.lean).
+#print axioms Analysis.Rlambda4_decomposition
+#print axioms Analysis.Rlambda5_decomposition
+#print axioms Analysis.li_decomposition_five_realized
+#print axioms Analysis.liFive_evidence
+
 -- v0.18.0 stage D — the spectral-square interface and THE BRIDGE: the geometric and
 -- analytic faces of the crux are equivalent (Square/Spectral.lean). Crux stays OPEN.
 #print axioms Square.Pos_Radd_self
