@@ -48,10 +48,11 @@ state both faces.) This module pins that boundary HONESTLY.
     `ExplicitFormulaTrace` (the Weil explicit formula as a trace; Weil 1952, Connes 1999), and
     `LiAgreesWith` (`computed = classical Li`). Each is shown genuine/inhabited; the real instances
     need ζ and — crucially — do NOT bear on positivity. REALIZATION LEDGER: `LiDecomposition`
-    realized non-trivially at `n = 1` (v0.15.3) and `n = 1, 2` (v0.18.0,
-    `Analysis.li_decomposition_two_realized`); `ExplicitFormulaTrace` and `LiAgreesWith` realized at
-    the built slices (v0.19.0, `Analysis/LiComplete.lean`) — the interfaces are retired exactly as
-    far as the built `λ` slices reach, and no further.
+    realized non-trivially at `n = 1` (v0.15.3), `n = 1, 2` (v0.18.0,
+    `Analysis.li_decomposition_two_realized`), and `n = 1, 2, 3` (v0.22.0,
+    `Analysis.li_decomposition_three_realized`, once `γ₂` gives `λ₃`); `ExplicitFormulaTrace` and
+    `LiAgreesWith` realized at the built slices (v0.19.0, `Analysis/LiComplete.lean`) — the
+    interfaces are retired exactly as far as the built `λ` slices reach, and no further.
 
   • The Li coefficients are typed as `λ : Nat → ExactBoundedReal` (a stream of certified-enclosure
     reals, `Analysis.ExactBounded`). ζ at integer `s ≥ 2` is built as a *concrete* such object
