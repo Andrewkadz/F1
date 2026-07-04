@@ -39,6 +39,13 @@ theorem Rabs_Rneg (x : Real) : Req (Rabs (Rneg x)) (Rabs x) :=
   Req_of_seq_Qeq (fun n => by
     show Qeq (Qabs (neg (x.seq n))) (Qabs (x.seq n)); rw [Qabs_neg]; exact Qeq_refl _)
 
+/-- **Subtraction triangle inequality** `|a − b| ≤ |a| + |b|`. The direct companion of
+    `Rabs_Radd`: since `a − b = a + (−b)` (`Rsub`), apply the additive triangle inequality and
+    rewrite `|−b| = |b|` (`Rabs_Rneg`). -/
+theorem Rabs_Rsub_le (a b : Real) : Rle (Rabs (Rsub a b)) (Radd (Rabs a) (Rabs b)) :=
+  Rle_trans (Rabs_Radd a (Rneg b))
+    (Radd_le_add (Rle_refl (Rabs a)) (Rle_of_Req (Rabs_Rneg b)))
+
 /-- **`|x| ≤ B ⟹ −B ≤ x`** (the other side), via `|−x| = |x|` and `Rle_of_Rabs_le`. -/
 theorem Rneg_le_of_Rabs_le {x B : Real} (h : Rle (Rabs x) B) : Rle (Rneg B) x :=
   Rle_trans (Rle_Rneg (Rle_of_Rabs_le (Rle_trans (Rle_of_Req (Rabs_Rneg x)) h)))
