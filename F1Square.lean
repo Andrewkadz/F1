@@ -223,6 +223,7 @@ import F1Square.Analysis.GammaFourBracket
 import F1Square.Analysis.ZeroGeometry
 import F1Square.Analysis.LambdaThree
 import F1Square.Analysis.LambdaThreePos
+import F1Square.Analysis.LiThree
 import F1Square.Analysis.LambdaFour
 import F1Square.Analysis.LambdaFive
 import F1Square.Analysis.RMulNF
